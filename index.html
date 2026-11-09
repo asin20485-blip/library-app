@@ -522,15 +522,14 @@ const base=render;render=function(){base();extra()};
 document.querySelector('.wrap').addEventListener('click',e=>{if(!e.target.closest('#burger'))$('#side').classList.remove('open')});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){const i=$('main input');if(i){e.preventDefault();i.focus()}}});
 if(loggedIn())render();
-})();
-<script>
-if ("serviceWorker" in navigator) {
+})()
+ if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js")
       .catch(error => console.error("Service worker error:", error));
-  });
+  })
 }
-</script>
 </script>
 </body>
 </html>
+
